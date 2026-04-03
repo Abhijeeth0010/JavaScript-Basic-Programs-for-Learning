@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom in Js</title>
+</head>
+<body>
+    <h1>Hello</h1>
+    <h1>Lwdya</h1>
+    <h1>Jevan Jhala?</h1>
+    <p id="para">Jaisi Karni Waisi Bharni!!!!!</p>
+    <p class="p">Main paragraph hoon hehe!!!</p>
+
+    <button onclick="change()">Daba muje bhadwe</button>
+
+    <script>
+        documnet.getElementById("para").innerText = "Kai re Bhosdicha";
+        const para = document.getElementsByClassName("p");
+        
+
+        function change() {
+            document.getElementsByTagName("h1")[0].innerText = "Welcome to JS!";
+            document.getElementsByTagName("h1")[0].style.color = "red";
+            
+            const h = document.getElementsByTagName("h1");
+            for (let i = 0; i < h.length; i++) {
+                h[i].style.backgroundColor = "pink";
+            }
+            h[0].textContent = "Hello BKL";
+            h[0].style.fontSize = "40px";
+        }
+
+    </script>
+</body>
+</html>

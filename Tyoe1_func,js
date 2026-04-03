@@ -1,0 +1,53 @@
+//function -- No input(parameters) and output(return)
+function add() {
+    let a = 5;
+    let b = 10;
+    return (a + b); 
+}
+let res = add();
+console.log(res);
+
+//function -- input(parameters) and output(return)
+function add(a, b) {
+    return (a + b); 
+}
+let res1 = add(10, 5);
+console.log(res);
+
+//function -- input(parameters) and No output(return)
+function add(a, b) {
+    console.log(a + b); 
+}
+add(10, 5);
+
+//function -- No input(parameters) and No output(return)
+function add(a, b) {
+    console.log(a + b); 
+}
+add(10, 5);
+
+// function declaration -- It is hoisted i.e, can call function before function declaration
+function greet(name, age) {
+    return `Hello Name is : ${name} and Age is ${age}!`;
+}
+let greeting = greet("Ramesh", 29);
+console.log(greeting);
+
+//function expression -- It is not hoisted i,e cannot call function before function declaration
+let sqr = function(a) {
+    return a * a;
+}
+let squareResult = sqr(5);
+console.log(squareResult);
+
+//Arrow Function => --  it is not hoisted
+let sq = num => num * num;
+console.log(sq(5));
+
+// multiple parameters arrow
+const multiply = (a, b) => a * b;
+console.log(multiply(2, 5));
+
+const greetHello = () => "Hello, World!";
+console.log(greetHello())
+
